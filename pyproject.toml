@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "prediction-markets-mcp-server"
+version = "0.1.0"
+description = "Standalone MIT MCP server for querying live Kalshi and Polymarket prediction markets, prices, volume, and cross-platform odds."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Victor Berg" }]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "prediction-markets",
+  "kalshi",
+  "polymarket",
+  "ai-agents",
+  "claude-desktop",
+  "cursor",
+  "python",
+  "finance",
+  "odds",
+]
+dependencies = [
+  "mcp>=2.0.0,<3",
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.urls]
+Homepage = "https://vimplement-tools.pages.dev/prediction-markets/"
+Repository = "https://github.com/bergvictor/prediction-markets-mcp-server"
+Issues = "https://github.com/bergvictor/prediction-markets-mcp-server/issues"
+
+[project.scripts]
+prediction-markets-mcp = "prediction_markets_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/prediction_markets_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

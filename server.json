@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bergvictor/prediction-markets-mcp-server",
+  "title": "Prediction Markets MCP Server",
+  "description": "Query live Kalshi and Polymarket prediction markets, prices, volume, and cross-platform odds.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/bergvictor/prediction-markets-mcp-server",
+    "source": "github",
+    "id": "1500722782"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/bergvictor/prediction-markets-mcp-server:0.1.0",
+      "runtimeHint": "docker",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
