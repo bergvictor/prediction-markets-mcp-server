@@ -97,11 +97,12 @@ python -m venv .venv
 .venv/bin/pytest -v
 ```
 
-## Related
+## Related Tools & Guides
 
 - Live browser checker: [vimplement-tools.pages.dev/prediction-markets](https://vimplement-tools.pages.dev/prediction-markets/)
+- Guide — Kalshi vs Polymarket arbitrage & spread scanner API (Python): [vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/)
 - Hosted Apify API ($4/1k PPE, scheduling, webhooks, datasets): [apify.com/vimplement/kalshi-polymarket-prediction-markets-api](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)
-- Done-for-you 48h setup ($299): [vimplement-tools.pages.dev/dfy-setup](https://vimplement-tools.pages.dev/dfy-setup/)
+- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=kalshi](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi)
 - Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
