@@ -21,6 +21,17 @@ All tools return read-only market quotes for research only — not trade executi
 
 Each normalized market record includes: `source`, `id`, `title`, `category`, `status`, `yes_probability` (`0.0..1.0`), `no_probability`, `yes_bid`, `yes_ask`, `spread`, `volume_24h_usd`, `volume_total_usd`, `liquidity_usd`, `close_time`, and `url`. `get_market_details` adds `subtitle`, `slug`, `last_price`, `open_interest_usd`, `outcomes`, and `description` when present.
 
+## Local `stdio` vs Hosted Cloud (Apify PPE) vs `$299` Turnkey Setup
+
+Use this free MIT server for interactive Kalshi and Polymarket quote lookups in Claude or Cursor. When you need unattended scheduled polling, stateful `onlyNew` / delta alerting on odds shifts and cross-venue spreads, bulk CSV/JSON exports, or Slack/Teams/Discord/n8n webhook alerts:
+
+| Option | Pricing | What You Get |
+| --- | --- | --- |
+| **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive Kalshi & Polymarket search, market details, top volume, and cross-platform odds comparison inside Claude Desktop or Cursor |
+| **Hosted Apify PPE Actor** | `$4 / 1,000` markets (`$5/mo` free Apify credit, `$0` idle) | [Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api) — scheduled cron runs, pre-billing volume/liquidity filters (`$0` filtered), bulk CSV/JSON datasets & webhooks |
+| **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live Kalshi vs Polymarket Odds Comparator](https://vimplement-tools.pages.dev/prediction-markets/) · [Guide: Arbitrage & Spread Scanner API (Python)](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/) · [n8n Workflow #08](https://vimplement-tools.pages.dev/n8n-templates/) |
+| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire scheduled Kalshi/Polymarket spread, volume & odds alerts into Slack, Teams, Discord, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi) |
+
 ## Installation
 
 Run directly with `uvx`:
@@ -99,10 +110,7 @@ python -m venv .venv
 
 ## Related Tools & Guides
 
-- Live browser checker: [vimplement-tools.pages.dev/prediction-markets](https://vimplement-tools.pages.dev/prediction-markets/)
-- Guide — Kalshi vs Polymarket arbitrage & spread scanner API (Python): [vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/)
-- Hosted Apify API ($4/1k PPE, scheduling, webhooks, datasets): [apify.com/vimplement/kalshi-polymarket-prediction-markets-api](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api)
-- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=kalshi](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi)
+- Guide — Connecting Claude Code & Cursor to live public data APIs via MCP: [vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
 - Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
