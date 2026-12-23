@@ -28,9 +28,22 @@ Use this free MIT server for interactive Kalshi and Polymarket quote lookups in 
 | Option | Pricing | What You Get |
 | --- | --- | --- |
 | **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive Kalshi & Polymarket search, market details, top volume, and cross-platform odds comparison inside Claude Desktop or Cursor |
+| **Zero-Install Remote MCP & x402 (Base USDC)** | `$0` MCP preview · `$0.005/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) · Pay-per-call bulk JSON: [`/api/x402/markets`](https://vimplement-tools.pages.dev/api/x402/markets) (`$0.005`, up to 60 markets) · [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
 | **Hosted Apify PPE Actor** | `$4 / 1,000` markets (`$5/mo` free Apify credit, `$0` idle) | [Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api) — scheduled cron runs, pre-billing volume/liquidity filters (`$0` filtered), bulk CSV/JSON datasets & webhooks |
 | **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live Kalshi vs Polymarket Odds Comparator](https://vimplement-tools.pages.dev/prediction-markets/) · [Guide: Arbitrage & Spread Scanner API (Python)](https://vimplement-tools.pages.dev/guides/kalshi-polymarket-arbitrage-api-python/) · [n8n Workflow #08](https://vimplement-tools.pages.dev/n8n-templates/) |
 | **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire scheduled Kalshi/Polymarket spread, volume & odds alerts into Slack, Teams, Discord, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=kalshi) |
+
+### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+
+Skip local `uvx`/Python installs by connecting directly to the hosted Streamable HTTP MCP server (zero API key required):
+
+```bash
+claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
+```
+
+Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
+
+For direct pay-per-call bulk JSON on Base Mainnet USDC (`eip155:8453`, zero accounts or API keys): [`/api/x402/markets`](https://vimplement-tools.pages.dev/api/x402/markets) (`$0.005`, up to 60 markets) — see [x402 Docs](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
