@@ -8,6 +8,16 @@ Standalone, MIT-licensed Model Context Protocol (MCP) server for querying live p
 
 All tools return read-only market quotes for research only — not trade execution or financial advice.
 
+## Instant Hosted Cloud Access (Zero Local Setup)
+
+Skip local `uvx`/Python setup — query Kalshi & Polymarket odds directly over hosted MCP, pay per call in Base USDC with no API key, or run scheduled cross-venue spread monitors with Card/PayPal:
+
+| Access Mode | Pricing & Billing | Direct Live Endpoints |
+| --- | --- | --- |
+| **Free Preview Remote MCP** | **`$0`** (zero auth, zero install) | [`vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) — `15` zero-auth tools + `x402_bulk_data_query` |
+| **Pure Pay-Per-Call x402 MCP / REST** | **`$0.005–$0.01 / call`** (Base USDC, no API key) | [`vimplement-tools.pages.dev/api/x402/mcp`](https://vimplement-tools.pages.dev/api/x402/mcp) · [`vimplement-tools.pages.dev/x402/`](https://vimplement-tools.pages.dev/x402/) (25 PaidByBots-verified Base USDC endpoints incl. [`/api/x402/markets`](https://vimplement-tools.pages.dev/api/x402/markets)) |
+| **Managed Bulk API on Apify Store** | **`$2.50 / 1k`** (`$1–$4/1k` suite, Card/PayPal live) | [Kalshi & Polymarket Prediction Markets API](https://apify.com/vimplement/kalshi-polymarket-prediction-markets-api) (Gold `$1.50/1k`, volume/liquidity filters, cron schedules & webhooks) |
+
 ## Tools
 
 | Tool | Parameters | Defaults | Purpose |
